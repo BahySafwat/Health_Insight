@@ -208,12 +208,13 @@ Provides interactive slicers for date, hospital, admission type, and condition a
 
 ---
 
-## Team Contributions (DEPI — Team 5)
+## Team Contributions (DEPI — Team 5) and instructor name
 
 - **Bahy Safwat (Team Leader):** Power BI data cleaning, DAX measures, dashbord development, project documentation, and team coordination.
 - **Peter Amgad:** Power BI, Data Cleaning, DAX measures  dashboard development and executive presentation design.
-- **Marco Maged:** Power BI visual design, Data Cleaning , DAX measures and executive presentation design.
-- **Maria Samuel:** Tableau 5-dashboard suite development and visual reconciliation in power Bi
+- **Marco Maged:** Power BI visual design, Data Cleaning , DAX measures, dashbord development and executive presentation design.
+- **Maria Samuel:** Tableau 5-dashboard suite development ,dashbord development in power bi and visual reconciliation in power bi
 - **Mohamed Waleed:** Data retrieval, SQL querying, and Python exploratory analysis.
 - **Evena Alfy:** Excel PivotTables, and executive Excel dashboard.
+- instructor : Adham Osama
 ````[cite: 1, 2, 6, 7, 8, 9, 10, 11]
