@@ -217,4 +217,12 @@ Provides interactive slicers for date, hospital, admission type, and condition a
 - **Mohamed Waleed:** Data retrieval, SQL querying, and Python exploratory analysis.
 - **Evena Alfy:** Excel PivotTables, and executive Excel dashboard.
 - instructor : Adham Osama
+
+
+## importank links
+- documentation
+https://drive.google.com/file/d/13K23CmCjMb8uWMrAf6pGRuCjm17KvGsY/view?usp=drivesdk
+- presentation and video
+https://drive.google.com/drive/folders/1MNc7IiTO4wSAdc5BzDSL8NbzqzOTQodY
+
 ````[cite: 1, 2, 6, 7, 8, 9, 10, 11]
